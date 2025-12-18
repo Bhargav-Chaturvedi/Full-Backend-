@@ -1,6 +1,3 @@
-const fs = require("fs");
-const http = require("http");
-const url = require("url");
 /////////////////////////////////////////////////////
 // Files
 // const read = fs.readFileSync("./txt/append.txt", "utf-8");
@@ -38,6 +35,11 @@ const url = require("url");
 
 /////////////////////////////////////////////////////
 // Server
+const fs = require("fs");
+const http = require("http");
+const url = require("url");
+const replaceTemplate = require("./modules/replaceTemplate");
+
 const templateOverview = fs.readFileSync(
   `${__dirname}/templates/template_overview.html`,
   "utf-8"
@@ -54,15 +56,26 @@ const data = fs.readFileSync(`${__dirname}/dev-data/data.json`, "utf-8");
 const dataObj = JSON.parse(data);
 
 const server = http.createServer((req, res) => {
-  const { pathname } = url.parse(req.url, true);
+  const { query, pathname } = url.parse(req.url, true);
   const pathName = pathname;
+
   // Overview page
   if (pathName === "/" || pathName === "/overview") {
     res.writeHead(200, { "Content-type": "text/html" });
-    res.end(templateOverview);
+
+    const cardsHtml = dataObj
+      .map((el) => replaceTemplate(templateCard, el))
+      .join("");
+    const output = templateOverview.replace("{%PRODUCT_CARDS%}", cardsHtml);
+    res.end(output);
+
     // Product page
   } else if (pathName === "/product") {
-    res.end("This is the product Page ");
+    console.log(query);
+    res.writeHead(200, { "Content-type": "text/html" });
+    const product = dataObj[query.id];
+    const output = replaceTemplate(templateProduct, product);
+    res.end(output);
     // APT
   } else if (pathName === "/api") {
     res.writeHead(200, { "Content-type": "application/json" });
