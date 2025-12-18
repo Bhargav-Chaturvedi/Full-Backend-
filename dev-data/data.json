@@ -6,9 +6,9 @@
     "from": "Spain",
     "nutrients": "Vitamin B, Vitamin K",
     "quantity": "4 🥑",
-    "price": "6.50",
+    "price": "585",
     "organic": true,
-    "description": "A ripe avocado yields to gentle pressure when held in the palm of the hand and squeezed. The fruit is not sweet, but distinctly and subtly flavored, with smooth texture. The avocado is popular in vegetarian cuisine as a substitute for meats in sandwiches and salads because of its high fat content. Generally, avocado is served raw, though some cultivars, including the common 'Hass', can be cooked for a short time without becoming bitter. It is used as the base for the Mexican dip known as guacamole, as well as a spread on corn tortillas or toast, served with spices."
+    "description": "A ripe avocado yields to gentle pressure when held in the palm of the hand and squeezed..."
   },
   {
     "id": 1,
@@ -17,9 +17,9 @@
     "from": "Portugal",
     "nutrients": "Vitamin A, Calcium",
     "quantity": "250g",
-    "price": "5.00",
+    "price": "450",
     "organic": false,
-    "description": "Creamy and distinct in flavor, goat cheese is a dairy product enjoyed around the world. Goat cheese comes in a wide variety of flavors and textures, from soft and spreadable fresh cheese to salty, crumbly aged cheese. Although it’s made using the same coagulation and separation process as cheese made from cow’s milk, goat cheese differs in nutrient content."
+    "description": "Creamy and distinct in flavor, goat cheese is a dairy product enjoyed around the world..."
   },
   {
     "id": 2,
@@ -28,9 +28,9 @@
     "from": "Portugal",
     "nutrients": "Vitamin C, Vitamin K",
     "quantity": "3 🥦",
-    "price": "5.50",
+    "price": "495",
     "organic": true,
-    "description": "Broccoli is known to be a hearty and tasty vegetable which is rich in dozens of nutrients. It is said to pack the most nutritional punch of any vegetable. When we think about green vegetables to include in our diet, broccoli is one of the foremost veggies to come to our mind. Broccoli is a cruciferous vegetable and part of the cabbage family, which includes vegetables such as Brussel sprouts and kale. Although the tastes are different, broccoli and these other vegetables are from the same family."
+    "description": "Broccoli is known to be a hearty and tasty vegetable which is rich in nutrients..."
   },
   {
     "id": 3,
@@ -39,9 +39,9 @@
     "from": "France",
     "nutrients": "Vitamin A, Vitamin K",
     "quantity": "20 🥕",
-    "price": "3.00",
+    "price": "270",
     "organic": true,
-    "description": "The carrot is a root vegetable that is often claimed to be the perfect health food. It is crunchy, tasty and highly nutritious. Carrots are a particularly good source of beta-carotene, fiber, vitamin K, potassium and antioxidants. Carrots have a number of health benefits. They are a weight loss friendly food and have been linked to lower cholesterol levels and improved eye health."
+    "description": "The carrot is a root vegetable that is crunchy, tasty and highly nutritious..."
   },
   {
     "id": 4,
@@ -50,8 +50,118 @@
     "from": "Germany",
     "nutrients": "Vitamin C, Magnesium",
     "quantity": "2 🌽",
-    "price": "2.00",
+    "price": "180",
     "organic": false,
-    "description": "Also known as maize, corn is one of the most popular cereal grains in the world. Popcorn and sweet corn are commonly eaten varieties, but refined corn products are also widely consumed, frequently as ingredients in foods. These include tortillas, tortilla chips, polenta, cornmeal, corn flour, corn syrup, and corn oil. Whole-grain corn is as healthy as any cereal grain, rich in fiber and many vitamins, minerals, and antioxidants."
+    "description": "Corn is one of the most popular cereal grains in the world..."
+  },
+  {
+    "id": 5,
+    "productName": "Red Apples",
+    "image": "🍎",
+    "from": "Italy",
+    "nutrients": "Fiber, Vitamin C",
+    "quantity": "6 🍎",
+    "price": "380",
+    "organic": true,
+    "description": "Apples are among the world’s most popular fruits. They are rich in fiber and antioxidants."
+  },
+  {
+    "id": 6,
+    "productName": "Bananas",
+    "image": "🍌",
+    "from": "Ecuador",
+    "nutrients": "Potassium, Vitamin B6",
+    "quantity": "6 🍌",
+    "price": "225",
+    "organic": false,
+    "description": "Bananas are one of the best sources of potassium and provide quick energy."
+  },
+  {
+    "id": 7,
+    "productName": "Strawberries",
+    "image": "🍓",
+    "from": "Netherlands",
+    "nutrients": "Vitamin C, Antioxidants",
+    "quantity": "500g",
+    "price": "520",
+    "organic": true,
+    "description": "Strawberries are bright red, juicy, and sweet with a high antioxidant content."
+  },
+  {
+    "id": 8,
+    "productName": "Fresh Spinach",
+    "image": "🥬",
+    "from": "Italy",
+    "nutrients": "Iron, Vitamin A",
+    "quantity": "300g",
+    "price": "300",
+    "organic": true,
+    "description": "Spinach is a leafy green vegetable loaded with vitamins, minerals, and antioxidants."
+  },
+  {
+    "id": 9,
+    "productName": "Brown Eggs",
+    "image": "🥚",
+    "from": "France",
+    "nutrients": "Protein, Vitamin D",
+    "quantity": "12 🥚",
+    "price": "440",
+    "organic": false,
+    "description": "Eggs are a complete protein source containing essential amino acids."
+  },
+  {
+    "id": 10,
+    "productName": "Whole Wheat Bread",
+    "image": "🍞",
+    "from": "Germany",
+    "nutrients": "Fiber, Vitamin B",
+    "quantity": "1 loaf",
+    "price": "250",
+    "organic": true,
+    "description": "Whole wheat bread is rich in fiber and supports digestive health."
+  },
+  {
+    "id": 11,
+    "productName": "Fresh Milk",
+    "image": "🥛",
+    "from": "Switzerland",
+    "nutrients": "Calcium, Protein",
+    "quantity": "1L",
+    "price": "170",
+    "organic": false,
+    "description": "Milk is a nutrient-rich beverage that supports bone health."
+  },
+  {
+    "id": 12,
+    "productName": "Almonds",
+    "image": "🌰",
+    "from": "USA",
+    "nutrients": "Healthy Fats, Vitamin E",
+    "quantity": "200g",
+    "price": "600",
+    "organic": true,
+    "description": "Almonds are nutrient-dense nuts rich in healthy fats and antioxidants."
+  },
+  {
+    "id": 13,
+    "productName": "Tomatoes",
+    "image": "🍅",
+    "from": "Spain",
+    "nutrients": "Vitamin C, Lycopene",
+    "quantity": "1kg",
+    "price": "280",
+    "organic": true,
+    "description": "Tomatoes are juicy fruits used widely in cooking and salads."
+  },
+  {
+    "id": 14,
+    "productName": "Basmati Rice",
+    "image": "🍚",
+    "from": "India",
+    "nutrients": "Carbohydrates, Energy",
+    "quantity": "2kg",
+    "price": "675",
+    "organic": false,
+    "description": "Basmati rice is aromatic long-grain rice commonly used in Indian cuisine."
   }
 ]
